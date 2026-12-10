@@ -1,0 +1,7 @@
+Segment,Customers,AverageRecency,AverageFrequency,TotalMonetary,AverageMonetary,CustomerShare,MonetaryShare
+Champions,907,12.82,11.46,5457347.2,6016.92,21.0,65.99
+At Risk,754,154.71,3.2,844014.02,1119.38,17.45,10.21
+Loyal Customers,382,39.57,5.75,774295.05,2026.95,8.84,9.36
+Potential Loyalists,720,17.74,1.96,479471.97,665.93,16.67,5.8
+Needs Attention,595,52.68,1.71,368754.4,619.76,13.77,4.46
+Hibernating,962,223.03,1.0,345754.68,359.41,22.27,4.18
